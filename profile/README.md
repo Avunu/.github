@@ -44,16 +44,16 @@ Ranked by commits to the default branch in the last 90 days, to 2026-12-30 UTC. 
 
 | # | Repository | Commits (90 days) | Description |
 | --- | --- | --- | --- |
-| 1 | [`frappe-nix`](https://github.com/Avunu/frappe-nix) | 395 | Reusable Nix infrastructure for Frappe bench projects |
+| 1 | [`frappe-nix`](https://github.com/Avunu/frappe-nix) | 393 | Reusable Nix infrastructure for Frappe bench projects |
 | 2 | [`site-docs`](https://github.com/Avunu/site-docs) | 361 | Avunu Open Source Projects Documentation Publishing |
 | 3 | [`odoo-nix`](https://github.com/Avunu/odoo-nix) | 241 | Nix-powered Odoo DevOps |
 | 4 | [`nixos-cluster-orchestration`](https://github.com/Avunu/nixos-cluster-orchestration) | 213 | NixOS module library for running application containers on bare-metal clusters. |
 | 5 | [`nix-devops`](https://github.com/Avunu/nix-devops) | 187 | Shared Nix base behind Avunu's product flakes |
-| 6 | [`carbon_theme`](https://github.com/Avunu/carbon_theme) | 171 | Carbon theme for Frappe |
+| 6 | [`carbon_theme`](https://github.com/Avunu/carbon_theme) | 167 | Carbon theme for Frappe |
 | 7 | [`erpnext_taskview`](https://github.com/Avunu/erpnext_taskview) | 163 | Advanced Project Management Workspace for ERPNext |
 | 8 | [`ui_text_editor`](https://github.com/Avunu/ui_text_editor) | 150 | Incorporate the Text Editor control from Frappe UI into the Frappe Framework. |
-| 9 | [`nixos-router`](https://github.com/Avunu/nixos-router) | 127 | Declarative gateway/router configuration. |
-| 10 | [`nixos-dev-workstation`](https://github.com/Avunu/nixos-dev-workstation) | 126 | NixOS module for development workstations |
+| 9 | [`nixos-dev-workstation`](https://github.com/Avunu/nixos-dev-workstation) | 127 | NixOS module for development workstations |
+| 10 | [`nixos-router`](https://github.com/Avunu/nixos-router) | 127 | Declarative gateway/router configuration. |
 | 11 | [`esign_webforms`](https://github.com/Avunu/esign_webforms) | 118 | Collect Electronic Signatures on Frappe Documents via Webforms |
 | 12 | [`employee_timeclock`](https://github.com/Avunu/employee_timeclock) | 115 | Employee timeclock for Frappe |
 | 13 | [`mercury_banking_integration`](https://github.com/Avunu/mercury_banking_integration) | 111 | Mercury Bank integration for ERPNext |
