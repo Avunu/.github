@@ -100,7 +100,7 @@ def main():
         f"Ranked by commits to the default branch in the last {WINDOW_DAYS} days, to {now:%Y-%m-%d} UTC. "
         "Archived repositories and forks are left out, so upstream history in forks such as `frappe` "
         "does not inflate the ranking. Commit counts include bot commits. "
-        f"Regenerated daily by [`update-repo-index.yml`]({WORKFLOW_URL}); do not edit the table by hand.",
+        f"Regenerated weekly by [`update-repo-index.yml`]({WORKFLOW_URL}); do not edit the table by hand.",
         "",
         f"| # | Repository | Commits ({WINDOW_DAYS} days) | Description |",
         "| --- | --- | --- | --- |",

@@ -40,7 +40,7 @@ Everything else is lowercase with hyphens and says what it does, for example [`j
 ## Most active public repositories
 
 <!-- repo-index:start -->
-Ranked by commits to the default branch in the last 90 days, to 2026-12-30 UTC. Archived repositories and forks are left out, so upstream history in forks such as `frappe` does not inflate the ranking. Commit counts include bot commits. Regenerated daily by [`update-repo-index.yml`](https://github.com/Avunu/.github/blob/main/.github/workflows/update-repo-index.yml); do not edit the table by hand.
+Ranked by commits to the default branch in the last 90 days, to 2026-12-30 UTC. Archived repositories and forks are left out, so upstream history in forks such as `frappe` does not inflate the ranking. Commit counts include bot commits. Regenerated weekly by [`update-repo-index.yml`](https://github.com/Avunu/.github/blob/main/.github/workflows/update-repo-index.yml); do not edit the table by hand.
 
 | # | Repository | Commits (90 days) | Description |
 | --- | --- | --- | --- |
