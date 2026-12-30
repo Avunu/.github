@@ -1,0 +1,8 @@
+{
+  "carbon_theme": "Carbon theme for Frappe",
+  "cloudflare-email-relay": "Multi-tenant Cloudflare Email Routing Worker that pushes inbound mail to the ERP that owns the domain",
+  "employee_timeclock": "Employee timeclock for Frappe",
+  "nix-devops": "Shared Nix base behind Avunu's product flakes",
+  "nixos-dev-workstation": "NixOS module for development workstations",
+  "wordpress-jwt-auth": "WordPress plugin that replaces native login with an external JWT provider"
+}
